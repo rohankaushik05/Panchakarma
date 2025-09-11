@@ -1,0 +1,82 @@
+/* Container */
+.dashboard-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Titles */
+.dashboard-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.dashboard-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 2rem;
+}
+
+/* Cards */
+.dashboard-card {
+  background: #ffffff;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Upcoming card highlight */
+.upcoming {
+  border-left: 6px solid #3498db;
+}
+
+/* Card Content */
+.card-content p {
+  margin: 0.3rem 0;
+}
+
+/* Lists */
+.dashboard-card ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.dashboard-card ul li {
+  background: #f9f9f9;
+  margin: 0.4rem 0;
+  padding: 0.6rem;
+  border-radius: 6px;
+}
+
+/* Button */
+.btn-view {
+  padding: 0.6rem 1.2rem;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-view:hover {
+  background-color: #217dbb;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 2rem;
+  color: #555;
+  font-size: 1.2rem;
+}

@@ -1,0 +1,71 @@
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-page h1 {
+  font-size: 2.5em;
+  color: var(--secondary);
+  margin-bottom: 20px;
+}
+
+.about-page p {
+  font-size: 1.1em;
+  color: var(--gray);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.about-section {
+  margin-top: 40px;
+}
+
+.about-section h2 {
+  font-size: 2em;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.about-section p {
+  font-size: 1em;
+  color: #444;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.about-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 24px;
+  width: 260px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.about-card h3 {
+  font-size: 1.2em;
+  color: var(--secondary);
+  margin-bottom: 12px;
+}
+
+.about-card p {
+  font-size: 0.95em;
+  color: #555;
+  line-height: 1.5;
+}

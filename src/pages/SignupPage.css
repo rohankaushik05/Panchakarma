@@ -1,0 +1,54 @@
+.form-container {
+  max-width: 350px;
+  margin: 60px auto;  /* 👈 ye form ko page ke beech me le aayega */
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-container input,
+.form-container select {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+  border: 1px solid #007bff;
+}
+
+.form-container select {
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+.form-container button {
+  padding: 10px;
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.form-container button:hover {
+  background: #0056b3;
+}
