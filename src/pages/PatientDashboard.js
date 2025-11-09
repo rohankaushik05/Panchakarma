@@ -56,7 +56,9 @@ export default function PatientDashboard() {
       <section className="dashboard-card">
         <h2>📂 Health Records</h2>
         <p>Access your reports and doctor’s notes anytime.</p>
-        <button className="btn-view">View Records</button>
+        <p>
+        <a href="/Records">View Records</a>
+      </p>
       </section>
     </div>
   );

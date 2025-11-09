@@ -1,5 +1,6 @@
 import React from "react";
 import "./Panchakarma.css";
+import { useNavigate } from "react-router-dom"; // ✅ Correct import for React Router DOM
 
 const therapies = [
   {
@@ -37,9 +38,7 @@ const therapies = [
 ];
 
 export default function PanchakarmaPage() {
-  const handleBookTherapy = (therapy) => {
-    alert(`You have selected: ${therapy.name}`);
-  };
+  const navigate = useNavigate(); // ✅ useNavigate replaces useRouter in React
 
   return (
     <div className="therapies-container">
@@ -53,8 +52,8 @@ export default function PanchakarmaPage() {
               <span>Cost: {therapy.cost}</span>
             </div>
             <button
-              className="book-btn"
-              onClick={() => handleBookTherapy(therapy)}
+              onClick={() => navigate("/payment")} // ✅ redirect to /payment page
+              className="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700"
             >
               Book Therapy
             </button>

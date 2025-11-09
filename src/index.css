@@ -83,15 +83,16 @@ nav a:hover { color: var(--primary); }
   max-width: 500px;
 }
 .hero h1 {
-  font-size: 2.5em;
+  font-size: 2.0em;
   margin-bottom: 12px;
   font-weight: 700;
   color: var(--secondary);
 }
 .hero p {
-  font-size: 1.13em;
+  font-size: 0.9em;
   margin-bottom: 24px;
   color: var(--gray);
+  text-align: justify;
 }
 .hero img {
   max-width: 100%;
@@ -100,7 +101,7 @@ nav a:hover { color: var(--primary); }
   object-fit: cover;
   width: 480px;
   aspect-ratio: 4/3;
-  height: 400px;
+  height: 350px;
   display: block;
 }
 main {
@@ -110,11 +111,16 @@ main {
 }
 .accordion-section {
   margin: 40px 0 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .accordion-section h1 {
-  font-size: 2.3em;
-  margin-bottom: 22px;
+  font-size: 2.0em;
+  margin-bottom: 26px;
   text-align: center;
+  display: flex;
+  justify-content: end;
 }
 .accordion {
   background: var(--white);

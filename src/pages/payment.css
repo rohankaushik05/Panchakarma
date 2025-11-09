@@ -1,0 +1,76 @@
+/* 💳 PaymentPage.css */
+
+.payment-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f7fa, #80deea);
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+.payment-box {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  width: 380px;
+  text-align: center;
+}
+
+.payment-box h2 {
+  color: #00796b;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.payment-box p {
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #00796b;
+  box-shadow: 0 0 5px rgba(0, 121, 107, 0.3);
+}
+
+button.pay-btn {
+  background-color: #00796b;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 0;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+button.pay-btn:hover {
+  background-color: #004d40;
+}
+
+.success-message {
+  color: green;
+  margin-top: 20px;
+  font-weight: 600;
+}

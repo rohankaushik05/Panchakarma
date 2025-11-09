@@ -8,14 +8,10 @@ function Hero() {
           Rejuvenate Your <br /> Being with Authentic <br /> Panchakarma
         </h1>
         <p>
-          Discover the ancient ayurvedic detoxification and healing system
-          tailored to restore your natural balance and vitality.
+         Panchakarma, Ayurveda’s signature detox therapy, balances Vata, Pitta, and Kapha through five core treatments—Vaman, Virechan, Basti, Nasya, and Raktamokshan. These therapies cleanse deep-seated toxins, rejuvenate the body, and restore natural harmony, promoting lasting health, vitality, and holistic well-being
         </p>
-        <button id="learn-panchakarma" className="primary-btn">
-          Learn more about Panchakarma
-        </button>
       </div>
-      <img src="/images/c2.png" alt="Herbs and Bowl" />
+      <img src="/images/c2.jpg" alt="Herbs and Bowl" />
     </section>
   );
 }

@@ -14,6 +14,8 @@ import Contact from "./pages/Contact";
 import PatientDashboard from "./pages/PatientDashboard";
 import DoctorDashboard from "./pages/DoctorDashboard";
 import Panchakarma from "./pages/Panchakarma";
+import Records from "./pages/Records";
+import Payment from "./pages/pay";   // ✅ Add this new import (you’ll create it next)
 
 function App() {
   return (
@@ -38,11 +40,12 @@ function App() {
         <Route path="/Login" element={<LoginPage />} />
         <Route path="/SignupPage" element={<SignupPage />} />
         <Route path="/About" element={<About />} />
-        <Route path="/Contact" element={<Contact/>} />
+        <Route path="/Contact" element={<Contact />} />
         <Route path="/patient-dashboard" element={<PatientDashboard />} />
         <Route path="/doctor-dashboard" element={<DoctorDashboard />} />
         <Route path="/Panchakarma" element={<Panchakarma />} />
-
+        <Route path="/Records" element={<Records />} />
+        <Route path="/payment" element={<Payment />} /> {/* ✅ New route */}
       </Routes>
     </Router>
   );

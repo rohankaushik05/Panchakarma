@@ -23,7 +23,7 @@ function DoctorDashboard() {
         <div className="card">
           <h2>Patient List</h2>
           <ul>
-            <li>Rahul Sharma - Age 28</li>
+            <li>Adarsh Dubey - Age 20</li>
             <li>Priya Verma - Age 35</li>
             <li>Aman Gupta - Age 42</li>
           </ul>
